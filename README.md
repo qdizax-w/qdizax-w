@@ -7,5 +7,6 @@
 🔭 Currently working on:
 - HyperOS/ColorOS porting project for RMX3686 and Miatoll devices (Portmation).
 - realme 10 Pro+ 5G WoA Project (Mu-Silicium).
+- HakiOS for Miatoll devices (iOS 16 and 18).
 
 That was all.
